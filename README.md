@@ -21,3 +21,23 @@ DNI de ejemplo: `40374767`.
 - Frame de 412 dp, una columna y solo scroll vertical (sin desplazamiento horizontal).
 - Texto de 16 px o más; márgenes seguros para cámara y barra de gestos.
 - Patrones: navegación inferior, menú hamburguesa para lo secundario, hoja inferior, deshacer, formularios con teclado adecuado.
+
+## Simulador SIRLOC VR
+Pestaña "VR" de la navegación inferior (y tarjeta "Capacitación en realidad virtual" en Inicio). Es una demostración conceptual en 2D del flujo que tendría un futuro entorno 3D, en 4 etapas:
+1. Ingreso al local de votación: instrucciones y controles.
+2. Exploración del entorno 3D: escena panorámica de 360° con 4 puntos por identificar (mesa, espacio de votación, señalización y circulación).
+3. Identificación de incidencias: una vía de acceso obstruida y 3 acciones posibles.
+4. Evaluación y retroalimentación: resultado con explicación y botón "Reiniciar simulación".
+
+Controles: arrastrar la escena, botones ◀ ▶ (giros de 30°), "Centrar", giroscopio (celular), visor VR en pantalla dividida con selección por mirada (1,5 s), teclado (flechas y Enter) y lista de botones como alternativa.
+La hoja "Diseño inmersivo: principios y retos" explica el tipo de experiencia (VR 3DoF), 6 principios de diseño inmersivo y 4 retos de usabilidad 3D resueltos.
+
+## Asistente SIRLOC (chatbot)
+Botón flotante "Asistente" en Inicio, Consultar y Ayuda, y opción "Asistente SIRLOC" en el menú ☰.
+- Chatbot con reglas (IA simulada, sin modelo de lenguaje): reconoce 13 temas (registro, documentos, estado, cancelación, horario, simulador VR, etc.) y calcula una confianza.
+- Confianza alta: responde. Media: pide aclarar con opciones. Baja: lo dice y ofrece temas o hablar con una persona.
+- Transparencia: se presenta como asistente automático y cada respuesta tiene "¿Por qué esta respuesta?" (tema, palabras reconocidas, confianza y fuente).
+- Control del usuario: "Me sirvió / No me sirvió", "Reformular", "Hablar con una persona" y ninguna acción sin confirmación (la cancelación abre la hoja de confirmación y se puede deshacer).
+- Voz opcional: botón "Voz" (dictado con revisión antes de enviar) y "Leer respuestas en voz alta", según el navegador y el permiso del micrófono.
+- Se conecta con el registro, la consulta y el simulador VR mediante botones de acción.
+- La hoja "Cómo funciona este asistente" explica la categoría (IA conversacional con voz), la justificación, el flujo (percibe, decide, actúa y explica), los principios de usabilidad aplicados y las tendencias futuras.

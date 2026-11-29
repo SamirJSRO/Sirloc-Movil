@@ -237,3 +237,81 @@ main{animation:enter .2s ease-out}
 .link-btn{align-self:flex-start;min-height:var(--tap);padding:0 .25rem;border:0;background:transparent;color:var(--brand-dark);font-weight:700;text-decoration:underline}
 .notice.error{border-color:#9c0c14;background:#fdecee;color:#6b0a10}
 .notice[hidden]{display:none}
+
+/* Simulador SIRLOC VR */
+.bottom-nav a{padding:.3rem .1rem}
+.vr-card{display:flex;flex-direction:column;gap:.9rem;margin:.75rem 0 1rem;padding:1rem;border:1px solid var(--line);border-radius:1rem;background:var(--surface)}
+.vr-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.vr-head span{color:var(--muted)}
+.vr-progress{height:.5rem;border-radius:99px;background:#dbe3f0;overflow:hidden}
+.vr-progress span{display:block;height:100%;border-radius:99px;background:#2563eb;transition:width .25s}
+.vr-body{display:flex;flex-direction:column;gap:.9rem}
+.vr-body h2,.vr-body h3{margin:0;font-size:1.1rem}
+.vr-body h2:focus{outline:none}
+.vr-body p{margin:0}
+.vr-help{display:flex;flex-direction:column;gap:.5rem;margin:0;padding-left:1.2rem}
+.vr-view{position:relative;overflow:hidden;border-radius:.9rem;background:#101a2c}
+.vr-canvas{display:block;width:100%;height:16rem;cursor:grab;touch-action:pan-y}
+.vr-canvas:active{cursor:grabbing}
+.vr-radar{position:absolute;top:.5rem;right:.5rem;width:84px;height:84px;pointer-events:none}
+.vr-controls{display:grid;grid-template-columns:1fr 2fr 1fr;gap:.5rem}
+.vr-toggles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.vr-toggles .button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:#fff}
+.vr-count{font-weight:700;color:var(--brand-dark)}
+.vr-list{display:flex;flex-direction:column;gap:.5rem;margin:0;padding:0;list-style:none}
+.vr-spot{display:flex;align-items:center;justify-content:space-between;gap:.75rem;width:100%;min-height:var(--big);padding:.5rem .9rem;border:1.5px solid var(--line);border-radius:.8rem;background:var(--surface);color:var(--ink);font-weight:600;text-align:left}
+.vr-spot:active{background:#e9edf3}
+.vr-spot-state{flex:none;color:var(--muted);font-weight:400}
+.vr-spot.done{border-color:var(--success);background:#edf8f1}
+.vr-spot.done .vr-spot-state{color:var(--success);font-weight:700}
+.vr-info{padding:.75rem .9rem;border-radius:.6rem;background:#eef2fb;color:#1c2f52}
+.vr-opts{display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem}
+.vr-option{width:100%;min-height:var(--big);padding:.7rem .9rem;border:1.5px solid #7b8aa0;border-radius:.8rem;background:var(--surface);color:var(--ink);font-weight:600;text-align:left}
+.vr-option:active{background:var(--tint);border-color:var(--brand)}
+#vr-options[hidden]{display:none}
+.vr-result{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:.5rem 0;text-align:center}
+.vr-check{display:grid;place-items:center;width:3rem;height:3rem;border:3px solid var(--success);border-radius:50%;color:var(--success);font-size:1.6rem;font-weight:700}
+.vr-check.bad{border-color:#b42318;color:#b42318}
+.vr-score{color:var(--success);font-size:1.7rem;font-weight:700}
+.vr-score.bad{color:#b42318}
+.vr-note{color:var(--muted)}
+.vr-visor{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:#000}
+@media(min-width:520px) and (min-height:640px){.vr-visor{position:absolute}}
+.vr-visor-bar{display:flex;align-items:center;gap:.75rem;padding:.5rem .75rem;background:#101a2c;color:#fff}
+.vr-visor-bar .button{width:auto;flex:none}
+.vr-visor-bar p{margin:0;font-size:1rem}
+.vr-visor-canvas{display:block;flex:1;width:100%;min-height:0}
+
+/* Asistente SIRLOC (chatbot) */
+.fab-chat{position:fixed;right:1rem;bottom:calc(var(--nav-h) + var(--safe-b) + 1rem);z-index:15;display:flex;align-items:center;gap:.5rem;min-height:var(--big);padding:0 1.15rem;border:0;border-radius:99px;background:var(--brand);color:#fff;font-weight:700;box-shadow:0 .4rem 1rem rgb(0 0 0/30%)}
+.fab-chat.high{bottom:calc(var(--nav-h) + var(--safe-b) + 6rem)}
+.fab-chat:active{background:var(--brand-dark);transform:scale(.97)}
+@media(min-width:520px) and (min-height:640px){.fab-chat{position:absolute}}
+.phone.kb-open .fab-chat,.phone.drawer-open .fab-chat{display:none}
+.chat-opts summary{display:flex;align-items:center;min-height:var(--tap);color:var(--brand-dark);font-weight:700;cursor:pointer}
+.chat-opts-body{display:flex;flex-direction:column;gap:.5rem;padding:.25rem 0 .5rem}
+.chat-log{display:flex;flex:1;flex-direction:column;gap:.9rem}
+.chat-msg{display:flex;flex-direction:column;gap:.25rem;max-width:94%;scroll-margin-bottom:9rem;-webkit-user-select:text;user-select:text}
+.chat-msg.user{align-self:flex-end;align-items:flex-end}
+.chat-who{margin:0;color:var(--muted)}
+.bubble{display:flex;flex-direction:column;gap:.7rem;padding:.8rem .95rem;border:1px solid var(--line);border-radius:1rem;border-bottom-left-radius:.3rem;background:var(--surface)}
+.bubble p{margin:0}
+.chat-msg.user .bubble{border-color:var(--brand);border-bottom-left-radius:1rem;border-bottom-right-radius:.3rem;background:var(--brand);color:#fff}
+.chat-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.chat-chip,.chat-action{min-height:var(--tap);padding:.4rem .95rem;border:1.5px solid var(--brand);border-radius:99px;background:var(--surface);color:var(--brand-dark);font-weight:700}
+.chat-action{border-color:var(--tint);background:var(--tint)}
+.chat-chip:active,.chat-action:active{background:#f5d3d6}
+.chat-why summary{display:flex;align-items:center;min-height:var(--tap);color:var(--brand-dark);font-weight:700;cursor:pointer}
+.chat-why p{padding-bottom:.25rem;color:var(--muted)}
+.chat-fb{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.chat-fb button{min-height:var(--tap);padding:0 .95rem;border:1.5px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink);font-weight:600}
+.chat-thanks{color:var(--success);font-weight:700}
+.chat-typing{margin:0;color:var(--muted)}
+.chat-status{min-height:1.5rem;margin:0;color:var(--brand-dark);font-weight:700}
+.chat-bar{position:sticky;bottom:calc(var(--bar-h) + var(--bar-safe));z-index:5;display:flex;align-items:stretch;gap:.5rem;margin:auto -1rem -1rem;padding:.75rem 1rem calc(.75rem + var(--safe-b));border-top:1px solid var(--line);background:var(--surface)}
+.phone.kb-open .chat-bar{padding-bottom:.75rem}
+.chat-bar input{flex:1;min-width:0;min-height:var(--big);padding:.6rem .95rem;border:1.5px solid #7b8aa0;border-radius:99px;background:#fff;color:var(--ink)}
+.chat-btn{flex:none;min-width:3.5rem;min-height:var(--big);padding:0 1rem;border:2px solid var(--brand);border-radius:99px;background:var(--brand);color:#fff;font-weight:700}
+.chat-btn:active{background:var(--brand-dark)}
+.chat-btn.voice{background:var(--surface);color:var(--brand-dark)}
+.chat-btn.voice[aria-pressed="true"]{background:var(--brand);color:#fff}
